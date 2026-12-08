@@ -1,7 +1,7 @@
 FROM mcr.microsoft.com/dotnet/runtime-deps:10.0 AS sqlpackage
 
-ARG SQLPACKAGE_URL=https://download.microsoft.com/download/18a5e51e-8332-4cbe-bb50-6d3a50c704c5/sqlpackage-linux-x64-en-170.4.83.3.zip
-ARG SQLPACKAGE_SHA256=E81EDE2429F3A15D9E752845C8928569C7706B3A911FAD2D1717C0F03E0FC7C3
+ARG SQLPACKAGE_URL=https://download.microsoft.com/download/79947157-18ea-4d8e-88af-c0906e8ee413/sqlpackage-linux-x64-en-170.6.60.2.zip
+ARG SQLPACKAGE_SHA256=ED92CFC69BE63BCDFB9079C6E73CFCFE7707E67630E3CC5834CF8FDD6F42DA7C
 
 SHELL ["/bin/bash", "-o", "pipefail", "-c"]
 
